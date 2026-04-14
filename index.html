@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PatBook</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">PatBook</div>
+  <input type="text" id="search" placeholder="Search books...">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#kategori">Kategori</a>
+    <a href="#trending">Trending</a>
+    <a href="#dashboard">Dashboard</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h1>Bangun lah kecerdasan mu</h1>
+    <p>Platform buku digital modern untuk developer & professional</p>
+    <button class="btn">Start Exploring</button>
+  </div>
+</section>
+
+<section class="stats">
+  <div><h2>50K+</h2><p>Users</p></div>
+  <div><h2>1K+</h2><p>Books</p></div>
+  <div><h2>99%</h2><p>Satisfaction</p></div>
+</section>
+
+<div class="layout">
+
+<aside class="sidebar" id="kategori">
+  <h3>Categories</h3>
+  <ul>
+    <li onclick="filterKategori('all')">All</li>
+    <li onclick="filterKategori('programming')">Programming</li>
+    <li onclick="filterKategori('cyber')">Cyber</li>
+    <li onclick="filterKategori('ai')">AI</li>
+  </ul>
+</aside>
+
+<main class="content">
+
+  <section id="trending">
+    <h2>🔥 Trending Books</h2>
+    <div id="product-list" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>⭐ Featured Collection</h2>
+    <div class="grid">
+      <div class="card highlight">Machine Learning</div>
+      <div class="card highlight">Fullstack Dev</div>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <h2>📊 Dashboard</h2>
+    <div class="dashboard">
+      <div class="box">Orders: 120</div>
+      <div class="box">Users: 5K</div>
+      <div class="box">Revenue: $12K</div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<section class="testi">
+  <h2>User Feedback</h2>
+  <div class="grid">
+    <div class="card">"Best platform!⭐⭐⭐⭐⭐"</div>
+    <div class="card">"UI nya sangat amat bersin!⭐⭐⭐⭐⭐"</div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Stay Updated</h2>
+  <input type="email" placeholder="Enter email">
+  <button class="btn">Subscribe</button>
+</section>
+
+<section class="form-section">
+  <div class="form-card">
+    <h2>Order Book</h2>
+
+    <form id="formPembelian">
+      <input type="text" id="nama" placeholder="Name">
+      <small class="error"></small>
+
+      <input type="email" id="email" placeholder="Email">
+      <small class="error"></small>
+
+      <input type="number" id="jumlah" placeholder="Qty">
+      <small class="error"></small>
+
+      <button class="btn full">Checkout</button>
+    </form>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 NeoBook X</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
